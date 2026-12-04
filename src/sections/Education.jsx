@@ -8,7 +8,7 @@ function EducationBackdrop({ theme }) {
       <div className="education-bg__stage">
         <img
           className={`education-bg__img education-bg__img--light ${theme === 'light' ? 'is-active' : ''}`}
-          src="/assets/education-light.jpg"
+          src={`${import.meta.env.BASE_URL}assets/education-light.jpg`}
           alt=""
           width="511"
           height="576"
@@ -16,7 +16,7 @@ function EducationBackdrop({ theme }) {
         />
         <img
           className={`education-bg__img education-bg__img--dark ${theme === 'dark' ? 'is-active' : ''}`}
-          src="/assets/education-dark.jpg"
+          src={`${import.meta.env.BASE_URL}assets/education-dark.jpg`}
           alt=""
           width="511"
           height="576"

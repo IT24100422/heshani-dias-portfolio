@@ -1,3 +1,6 @@
+
+const asset = (path) => `${import.meta.env.BASE_URL}${path}`;
+
 export const profile = {
   name: 'Heshani Dias',
   wordmark: 'HESHANI DIAS',
@@ -8,7 +11,7 @@ export const profile = {
   email: 'heshanidias2003@gmail.com',
   linkedin: 'https://www.linkedin.com/in/2003-heshani-dias',
   github: 'https://github.com/IT24100422',
-  cv: '/Heshani_Dias_CV.pdf',
+  cv: asset('Heshani_Dias_CV.pdf'),
 };
 
 export const nav = [
@@ -106,12 +109,24 @@ export const skills = [
     name: 'AI & Machine Learning',
     icon: 'sparkle',
     tech: [
-      'Machine Learning (ML)', 'Deep Learning', 'Natural Language Processing (NLP)',
-      'Generative AI', 'Large Language Models (LLMs)', 'AI Agents',
-      'Retrieval-Augmented Generation (RAG)', 'Prompt Engineering',
-      'Text and Image Embeddings', 'Semantic Search', 'Vector Search',
-      'Classification', 'Regression', 'Model Training and Evaluation',
-      'TensorFlow', 'Keras', 'Scikit-learn', 'XGBoost',
+      'Machine Learning (ML)',
+      'Deep Learning',
+      'Natural Language Processing (NLP)',
+      'Generative AI',
+      'Large Language Models (LLMs)',
+      'AI Agents',
+      'Retrieval-Augmented Generation (RAG)',
+      'Prompt Engineering',
+      'Text and Image Embeddings',
+      'Semantic Search',
+      'Vector Search',
+      'Classification',
+      'Regression',
+      'Model Training and Evaluation',
+      'TensorFlow',
+      'Keras',
+      'Scikit-learn',
+      'XGBoost',
     ],
   },
   {
@@ -125,9 +140,18 @@ export const skills = [
     name: 'Data Engineering & Analytics',
     icon: 'layers',
     tech: [
-      'ETL', 'Data Pipelines', 'Data Cleaning', 'Data Preprocessing',
-      'Data Transformation', 'Data Validation', 'Exploratory Data Analysis (EDA)',
-      'Statistical Analysis', 'Data Visualization', 'Pandas', 'NumPy', 'Matplotlib',
+      'ETL',
+      'Data Pipelines',
+      'Data Cleaning',
+      'Data Preprocessing',
+      'Data Transformation',
+      'Data Validation',
+      'Exploratory Data Analysis (EDA)',
+      'Statistical Analysis',
+      'Data Visualization',
+      'Pandas',
+      'NumPy',
+      'Matplotlib',
     ],
   },
   {
@@ -135,8 +159,13 @@ export const skills = [
     name: 'Databases & Query Languages',
     icon: 'database',
     tech: [
-      'SQL', 'PostgreSQL', 'Microsoft SQL Server', 'MongoDB', 'Supabase',
-      'pgvector', 'Relational Database Design',
+      'SQL',
+      'PostgreSQL',
+      'Microsoft SQL Server',
+      'MongoDB',
+      'Supabase',
+      'pgvector',
+      'Relational Database Design',
     ],
   },
   {
@@ -144,8 +173,13 @@ export const skills = [
     name: 'Backend & API Development',
     icon: 'server',
     tech: [
-      'FastAPI', 'Spring Boot', 'Node.js', 'Express.js', 'ASP.NET Core',
-      'RESTful API Development', 'API Integration',
+      'FastAPI',
+      'Spring Boot',
+      'Node.js',
+      'Express.js',
+      'ASP.NET Core',
+      'RESTful API Development',
+      'API Integration',
     ],
   },
   {
@@ -159,23 +193,41 @@ export const skills = [
     name: 'Development Tools & Platforms',
     icon: 'wrench',
     tech: [
-      'Git', 'GitHub', 'Postman', 'Visual Studio Code', 'Jupyter Notebook',
-      'Streamlit', 'Vercel', 'Railway', 'Linux',
+      'Git',
+      'GitHub',
+      'Postman',
+      'Visual Studio Code',
+      'Jupyter Notebook',
+      'Streamlit',
+      'Vercel',
+      'Railway',
+      'Linux',
     ],
   },
   {
     id: 'cloud',
     name: 'Cloud & DevOps',
     icon: 'cloud',
-    tech: ['EC2', 'S3', 'IAM', 'Cloud Infrastructure', 'Cloud Security', 'Pricing'],
+    tech: [
+      'EC2',
+      'S3',
+      'IAM',
+      'Cloud Infrastructure',
+      'Cloud Security',
+      'Pricing',
+    ],
   },
   {
     id: 'se',
     name: 'Software Engineering & QA',
     icon: 'shield',
     tech: [
-      'Object-Oriented Programming (OOP)', 'Software Development Life Cycle (SDLC)',
-      'Unit Testing', 'API Testing', 'Software Testing', 'Requirements Analysis',
+      'Object-Oriented Programming (OOP)',
+      'Software Development Life Cycle (SDLC)',
+      'Unit Testing',
+      'API Testing',
+      'Software Testing',
+      'Requirements Analysis',
       'Technical Documentation',
     ],
   },
@@ -184,8 +236,12 @@ export const skills = [
     name: 'Responsible AI',
     icon: 'scale',
     tech: [
-      'AI Fairness', 'Bias Mitigation', 'Fairness Evaluation', 'AI Output Evaluation',
-      'Hallucination Assessment', 'Model Validation',
+      'AI Fairness',
+      'Bias Mitigation',
+      'Fairness Evaluation',
+      'AI Output Evaluation',
+      'Hallucination Assessment',
+      'Model Validation',
     ],
   },
 ];
@@ -197,7 +253,7 @@ export const projects = [
     name: 'RAGLens',
     tagline: 'RAG Evaluation Framework',
     visual: 'image',
-    image: '/assets/projects/raglens.jpg',
+    image: asset('assets/projects/raglens.jpg'),
     meta: 'Python · NLP · RAG',
     description:
       'Developed a Python-based evaluation framework for assessing the quality and reliability of Retrieval-Augmented Generation systems. The framework evaluates generated answers through answer relevance, evidence support and hallucination assessment. Experimented with fixed-size, overlapping and semantic chunking strategies to examine how different document segmentation approaches influence retrieval quality.',
@@ -211,7 +267,7 @@ export const projects = [
     cardName: 'Lost & Found',
     tagline: 'Semantic item recovery',
     visual: 'image',
-    image: '/assets/projects/lostfound.jpg',
+    image: asset('assets/projects/lostfound.jpg'),
     meta: 'FastAPI · pgvector',
     description:
       'Developed a full-stack campus item-recovery platform that helps identify potentially matching lost and found reports through text and image-based semantic matching. Integrated backend services with PostgreSQL and pgvector to store report information and perform vector similarity searches, supporting more intelligent item discovery than simple keyword matching.',
@@ -224,7 +280,7 @@ export const projects = [
     name: 'MediRoute AI',
     tagline: 'Healthcare navigation & booking',
     visual: 'image',
-    image: '/assets/projects/mediroute.jpg',
+    image: asset('assets/projects/mediroute.jpg'),
     meta: 'NLP · MERN · In Progress',
     status: 'In Progress',
     description:
@@ -238,7 +294,7 @@ export const projects = [
     name: 'FixFlow AI',
     tagline: 'Maintenance request management',
     visual: 'image',
-    image: '/assets/projects/fixflow.jpg',
+    image: asset('assets/projects/fixflow.jpg'),
     meta: 'ASP.NET Core · Agentic AI',
     description:
       'Developed a full-stack maintenance management system that integrates data-driven request assessment and an agentic AI workflow. The platform supports maintenance request classification, risk assessment, technician matching and scheduling. Contributed to API-based integration and relational database-driven functionality across the application.',
@@ -251,7 +307,7 @@ export const projects = [
     name: 'QuickBite',
     tagline: 'Food delivery application',
     visual: 'image',
-    image: '/assets/projects/quickbite.jpg',
+    image: asset('assets/projects/quickbite.jpg'),
     meta: 'React Native · Node.js',
     description:
       "Designed and developed the Food Management module of a food delivery mobile application. The module supports food catalog administration and customer-facing food browsing, contributing to the application's food management functionality.",
@@ -263,7 +319,7 @@ export const projects = [
     name: 'Boat Safari',
     tagline: 'Trip management system',
     visual: 'image',
-    image: '/assets/projects/boatsafari.jpg',
+    image: asset('assets/projects/boatsafari.jpg'),
     meta: 'Java · SQL Server',
     description:
       'Developed a web-based management system for handling boat safari operations. The application supports boat bookings, trip scheduling, staff management and administrative reporting, helping organize essential operational activities in one system.',
@@ -275,13 +331,22 @@ export const projects = [
     name: 'LearnHub',
     tagline: 'AI course recommendations',
     visual: 'image',
-    image: '/assets/projects/learnhub.jpg',
+    image: asset('assets/projects/learnhub.jpg'),
     meta: 'React · RAG · Ollama',
     description:
       'Developed an AI-powered course recommendation platform that helps learners discover relevant online courses using natural-language search and filtering by category, difficulty level and price. Integrated TF-IDF similarity retrieval with Retrieval-Augmented Generation backed by PostgreSQL and a locally hosted Qwen2.5 LLM via Ollama to deliver grounded recommendations and relevance explanations.',
     tech: [
-      'React', 'JavaScript', 'Node.js', 'Express.js', 'Python', 'Flask',
-      'PostgreSQL', 'TF-IDF', 'RAG', 'Ollama', 'Qwen2.5 (1.5B)',
+      'React',
+      'JavaScript',
+      'Node.js',
+      'Express.js',
+      'Python',
+      'Flask',
+      'PostgreSQL',
+      'TF-IDF',
+      'RAG',
+      'Ollama',
+      'Qwen2.5 (1.5B)',
     ],
     repo: 'https://github.com/IT24100422/learnhub-ai',
     link: null,
@@ -291,7 +356,7 @@ export const projects = [
     name: 'Online Toy Store',
     tagline: 'E-commerce web application',
     visual: 'image',
-    image: '/assets/projects/toystore.jpg',
+    image: asset('assets/projects/toystore.jpg'),
     meta: 'Java · JSP · Maven',
     description:
       'Developed an e-commerce web application designed to provide customers with a convenient platform for browsing and purchasing toys online. Implemented product management functionality, customer-facing browsing interfaces and end-to-end online shopping workflows using Java, JSP, Servlets and JSTL.',
@@ -323,7 +388,7 @@ export const research = [
     recognition: null,
     description:
       'A co-authored research contribution on a lost and found management system that applies the Sigmoid Loss for Language Image Pre-Training (SigLIP) algorithm together with logistic regression re-ranking, presented at DTechBiz 2026.',
-    certificate: '/assets/certificates/lost-found-presentation.jpg',
+    certificate: asset('assets/certificates/lost-found-presentation.jpg'),
     certificateAlt:
       'DTechBiz 2026 presentation certificate for the Lost and Found Management System paper authored by Heshani Dias and co-authors',
   },
@@ -338,7 +403,7 @@ export const certifications = [
     kind: 'certification',
     images: [
       {
-        src: '/assets/certificates/python-for-beginners.jpg',
+        src: asset('assets/certificates/python-for-beginners.jpg'),
         label: 'Certificate',
         alt: 'Python for Beginners certificate issued to Heshani Dias by the University of Moratuwa',
       },
@@ -352,12 +417,12 @@ export const certifications = [
     kind: 'certification',
     images: [
       {
-        src: '/assets/certificates/ai-ml-engineer-stage-1.jpg',
+        src: asset('assets/certificates/ai-ml-engineer-stage-1.jpg'),
         label: 'Stage 1',
         alt: 'SLIIT AI/ML Engineer Stage 1 certificate of completion issued to Heshani Dias',
       },
       {
-        src: '/assets/certificates/ai-ml-engineer-stage-2.jpg',
+        src: asset('assets/certificates/ai-ml-engineer-stage-2.jpg'),
         label: 'Stage 2',
         alt: 'SLIIT AI/ML Engineer Stage 2 certificate of completion issued to Heshani Dias',
       },
@@ -395,7 +460,7 @@ export const certifications = [
     kind: 'award',
     images: [
       {
-        src: '/assets/certificates/best-paper-award.jpg',
+        src: asset('assets/certificates/best-paper-award.jpg'),
         label: 'Award certificate',
         alt: 'DTechBiz 2026 Best Paper Award certificate presented to Heshani Dias for AI chatbot mental health help-seeking research',
       },

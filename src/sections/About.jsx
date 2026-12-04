@@ -25,7 +25,7 @@ export default function About({ onNavigate }) {
             <div className="portrait__frame">
               <div className="portrait__inner">
                 <img
-                  src="/assets/profile.jpg"
+                  src={`${import.meta.env.BASE_URL}assets/profile.jpg`}
                   alt="Portrait of Heshani Dias"
                   width="788"
                   height="1025"

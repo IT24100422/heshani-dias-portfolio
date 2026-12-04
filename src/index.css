@@ -29,7 +29,7 @@
   --gold: #86662c;
   --shadow: 0 34px 70px -42px rgba(18, 24, 50, 0.55);
   --shadow-soft: 0 18px 40px -28px rgba(18, 24, 50, 0.45);
-  --fabric: url('/assets/fabric-light.jpg');
+  --fabric: url('./assets/fabric-light.jpg');
   --fabric-opacity: 0.93;
   --header-bg: rgba(244, 242, 236, 0.76);
   --glow: rgba(255, 255, 255, 0.75);
@@ -54,7 +54,7 @@
   --gold: #e3c387;
   --shadow: 0 40px 80px -40px rgba(0, 0, 0, 0.85);
   --shadow-soft: 0 22px 44px -30px rgba(0, 0, 0, 0.8);
-  --fabric: url('/assets/fabric-dark.jpg');
+  --fabric: url('./assets/fabric-dark.jpg');
   --fabric-opacity: 0.82;
   --header-bg: rgba(9, 12, 30, 0.68);
   --glow: rgba(125, 112, 205, 0.25);

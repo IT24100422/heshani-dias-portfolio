@@ -28,7 +28,7 @@ export default function Header({ active, onNavigate, theme, onToggleTheme, menuO
         >
           <img
             className="wordmark__mark"
-            src={theme === 'dark' ? '/assets/hd-logo-ivory.png' : '/assets/hd-logo.png'}
+            src={`${import.meta.env.BASE_URL}assets/${theme === 'dark' ? 'hd-logo-ivory.png' : 'hd-logo.png'}`}
             alt=""
             width="180"
             height="165"

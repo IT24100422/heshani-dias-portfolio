@@ -6,7 +6,7 @@ export default function NetworkBackdrop({ theme, variant = 'home' }) {
       <div className="network-bg__stage">
         <img
           className={`network-bg__img network-bg__img--light ${theme === 'light' ? 'is-active' : ''}`}
-          src="/assets/tech-light.jpg"
+          src={`${import.meta.env.BASE_URL}assets/tech-light.jpg`}
           alt=""
           width="1024"
           height="281"
@@ -14,7 +14,7 @@ export default function NetworkBackdrop({ theme, variant = 'home' }) {
         />
         <img
           className={`network-bg__img network-bg__img--dark ${theme === 'dark' ? 'is-active' : ''}`}
-          src="/assets/tech-dark.jpg"
+          src={`${import.meta.env.BASE_URL}assets/tech-dark.jpg`}
           alt=""
           width="1024"
           height="284"
