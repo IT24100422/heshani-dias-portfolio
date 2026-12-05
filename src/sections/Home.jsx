@@ -32,11 +32,25 @@ export default function Home({ onNavigate, theme }) {
           </a>
         </div>
 
-        <div className="home__art" aria-hidden="true">
-          <Sparkle className="sparkle--a" size={20} />
-          <Sparkle className="sparkle--b" size={12} />
-          <Sparkle className="sparkle--c" size={15} />
-        </div>
+        
+<div className="home__art">
+  
+<div className="home__portrait">
+  <img
+    src={`${import.meta.env.BASE_URL}assets/profile-${theme === 'dark' ? 'dark' : 'light'}.jpg`}
+    alt="Portrait of Heshani Dias"
+    width="788"
+    height="1025"
+    fetchPriority="high"
+  />
+</div>
+
+
+  <Sparkle className="sparkle--a" size={20} />
+  <Sparkle className="sparkle--b" size={12} />
+  <Sparkle className="sparkle--c" size={15} />
+</div>
+
       </div>
     </section>
   );

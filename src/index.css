@@ -920,6 +920,72 @@ button {
   min-height: 100%;
   pointer-events: none;
 }
+/* Home hero circular portrait */
+
+.home__art {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+/* Seamless celestial portrait */
+
+.home__portrait {
+  position: relative;
+  z-index: 1;
+  transform: translateX(-76px);
+  width: clamp(260px, 30vw, 420px);
+  aspect-ratio: 1;
+  padding: 0;
+  border: none;
+  border-radius: 50%;
+  overflow: hidden;
+  background: transparent;
+  box-shadow: none;
+}
+
+.home__portrait::before {
+  content: '';
+  position: absolute;
+  inset: -5%;
+  z-index: 2;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle at center,
+    transparent 55%,
+    color-mix(in srgb, var(--bg) 18%, transparent) 78%,
+    var(--bg) 100%
+  );
+  pointer-events: none;
+}
+
+.home__portrait img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center 25%;
+  border: none;
+  border-radius: 50%;
+  filter: brightness(0.80);
+  -webkit-mask-image: radial-gradient(
+    ellipse at center,
+    #000 42%,
+    rgba(0, 0, 0, 0.95) 57%,
+    rgba(0, 0, 0, 0.65) 72%,
+    transparent 100%
+  );
+  mask-image: radial-gradient(
+    ellipse at center,
+    #000 42%,
+    rgba(0, 0, 0, 0.95) 57%,
+    rgba(0, 0, 0, 0.65) 72%,
+    transparent 100%
+  );
+}
+
+
 
 .data-flow-canvas {
   position: absolute;
@@ -2539,8 +2605,14 @@ button {
   }
 
   .home__art {
-    display: none;
-  }
+  display: flex;
+  min-height: 230px;
+  padding: 0 0 24px;
+}
+
+.home__portrait {
+  width: clamp(170px, 34vw, 230px);
+}
 
   .about__grid,
   .education__grid,
@@ -2706,6 +2778,9 @@ button {
 }
 
 @media (max-width: 620px) {
+  .home__portrait {
+  width: 165px;
+}
   :root {
     --header-h: 56px;
     --footer-h: 50px;

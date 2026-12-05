@@ -1,7 +1,7 @@
 import { about, personalityTraits, profile } from '../data/content.js';
 import Section from '../components/Section.jsx';
 import Icon from '../components/Icon.jsx';
-import Sparkle from '../components/Sparkle.jsx';
+
 
 export default function About({ onNavigate }) {
   return (
@@ -21,21 +21,7 @@ export default function About({ onNavigate }) {
             </p>
           </div>
 
-          <div className="portrait">
-            <div className="portrait__frame">
-              <div className="portrait__inner">
-                <img
-                  src={`${import.meta.env.BASE_URL}assets/profile.jpg`}
-                  alt="Portrait of Heshani Dias"
-                  width="788"
-                  height="1025"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
-            </div>
-            <Sparkle className="portrait__sparkle" size={14} />
-          </div>
+          
         </div>
 
         <div className="about__copy reveal">
