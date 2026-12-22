@@ -256,7 +256,7 @@ export const projects = [
     image: asset('assets/projects/raglens.jpg'),
     meta: 'Python · NLP · RAG',
     description:
-      'Collaborated as part of a team to develop a full-stack campus item-recovery platform that helps identify potentially matching lost and found reports through text and image-based semantic matching. Contributed to integrating backend services with PostgreSQL and pgvector to store report information and perform vector similarity searches, enabling more intelligent item discovery than simple keyword matching.',
+      'Developed RAGLens, a Python-based framework for evaluating Retrieval-Augmented Generation (RAG) systems. The framework assesses retrieval relevance, answer correctness, evidence support, and hallucination risks to help evaluate the reliability and quality of RAG applications.',
     tech: ['Python', 'NLP', 'Text Embeddings', 'RAG', 'Data Evaluation'],
     link: null,
   },
@@ -270,7 +270,7 @@ export const projects = [
     image: asset('assets/projects/lostfound.jpg'),
     meta: 'FastAPI · pgvector',
     description:
-      'Developed a full-stack campus item-recovery platform that helps identify potentially matching lost and found reports through text and image-based semantic matching. Integrated backend services with PostgreSQL and pgvector to store report information and perform vector similarity searches, supporting more intelligent item discovery than simple keyword matching.',
+      'Collaborated as part of a team to develop a full-stack campus item-recovery platform that helps identify potentially matching lost and found reports through text and image-based semantic matching. Contributed to integrating backend services with PostgreSQL and pgvector to store report information and perform vector similarity searches, enabling more intelligent item discovery than simple keyword matching.',
     tech: ['Python', 'FastAPI', 'PostgreSQL', 'pgvector', 'Spring Boot', 'React'],
     link: null,
   },
