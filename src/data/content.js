@@ -256,7 +256,7 @@ export const projects = [
     image: asset('assets/projects/raglens.jpg'),
     meta: 'Python · NLP · RAG',
     description:
-      'Developed a Python-based evaluation framework for assessing the quality and reliability of Retrieval-Augmented Generation systems. The framework evaluates generated answers through answer relevance, evidence support and hallucination assessment. Experimented with fixed-size, overlapping and semantic chunking strategies to examine how different document segmentation approaches influence retrieval quality.',
+      'Collaborated as part of a team to develop a full-stack campus item-recovery platform that helps identify potentially matching lost and found reports through text and image-based semantic matching. Contributed to integrating backend services with PostgreSQL and pgvector to store report information and perform vector similarity searches, enabling more intelligent item discovery than simple keyword matching.',
     tech: ['Python', 'NLP', 'Text Embeddings', 'RAG', 'Data Evaluation'],
     link: null,
   },
@@ -310,7 +310,7 @@ export const projects = [
     image: asset('assets/projects/quickbite.jpg'),
     meta: 'React Native · Node.js',
     description:
-      "Designed and developed the Food Management module of a food delivery mobile application. The module supports food catalog administration and customer-facing food browsing, contributing to the application's food management functionality.",
+      "Collaborated as part of a team to design and develop a Food Management module for a food delivery mobile application. The module supports food catalog administration and customer-facing food browsing, contributing to the application's overall functionality.",
     tech: ['React Native', 'Node.js', 'Express.js', 'MongoDB'],
     link: null,
   },
